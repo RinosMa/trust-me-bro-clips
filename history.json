@@ -505,5 +505,21 @@
   "levels": [
    20
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "format": "triple_fail",
+  "levels": [
+   9,
+   21,
+   22
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "format": "challenge",
+  "levels": [
+   9
+  ]
  }
 ]
