@@ -539,5 +539,19 @@
    29,
    27
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "format": "fail_then_clear",
+  "levels": [
+   17
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "format": "he_said",
+  "levels": [
+   11
+  ]
  }
 ]
