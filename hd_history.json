@@ -1468,5 +1468,55 @@
   "date": "2026-11-30",
   "format": "gas_chase",
   "hook": "THE GAS GUZZLER IS RIGHT BEHIND"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "the_jump",
+  "hook": "POV: YOU HIT THE LOOP RAMP"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "garage",
+  "hook": "16 ELECTRIC CARS PICK ONE"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "close_call",
+  "hook": "ONE MISTAKE..."
+ },
+ {
+  "date": "2026-12-01",
+  "format": "world_tour",
+  "hook": "WHICH COUNTRY IS YOUR FAVE?"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "jet_mode",
+  "hook": "WHEN THE CAR STARTS FLYING"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "the_jump",
+  "hook": "POV: YOU HIT THE LOOP RAMP"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "gas_chase",
+  "hook": "THE GAS GUZZLER IS RIGHT BEHIND"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "close_call",
+  "hook": "DON'T LET THE GAS CAR CATCH YOU"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "jet_mode",
+  "hook": "WHEN THE CAR STARTS FLYING"
+ },
+ {
+  "date": "2026-12-01",
+  "format": "gas_chase",
+  "hook": "RUN FROM THE GAS CAR"
  }
 ]
