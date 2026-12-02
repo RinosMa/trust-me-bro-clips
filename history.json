@@ -553,5 +553,19 @@
   "levels": [
    11
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "format": "challenge",
+  "levels": [
+   23
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "format": "freeze_guess",
+  "levels": [
+   3
+  ]
  }
 ]
