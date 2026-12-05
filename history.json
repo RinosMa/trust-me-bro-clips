@@ -601,5 +601,19 @@
    19,
    21
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "format": "fail_then_clear",
+  "levels": [
+   27
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "format": "freeze_guess",
+  "levels": [
+   15
+  ]
  }
 ]
