@@ -1668,5 +1668,55 @@
   "date": "2026-12-04",
   "format": "jet_mode",
   "hook": "SKIP TRAFFIC LIKE THIS"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "world_tour",
+  "hook": "WHICH COUNTRY IS YOUR FAVE?"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "gas_chase",
+  "hook": "THE GAS GUZZLER IS RIGHT BEHIND"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "close_call",
+  "hook": "DON'T LET THE GAS CAR CATCH YOU"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "world_tour",
+  "hook": "ONE FLYING CAR. SIX COUNTRIES."
+ },
+ {
+  "date": "2026-12-05",
+  "format": "jet_mode",
+  "hook": "SKIP TRAFFIC LIKE THIS"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "garage",
+  "hook": "BUILD YOUR DREAM EV"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "world_tour",
+  "hook": "ONE FLYING CAR. SIX COUNTRIES."
+ },
+ {
+  "date": "2026-12-05",
+  "format": "the_jump",
+  "hook": "REAL FLYING CAR OR VIDEO GAME?"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "jet_mode",
+  "hook": "JET MODE: ACTIVATED"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "world_tour",
+  "hook": "DRIVE FROM THE USA TO JAPAN"
  }
 ]
