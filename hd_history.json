@@ -1718,5 +1718,55 @@
   "date": "2026-12-05",
   "format": "world_tour",
   "hook": "DRIVE FROM THE USA TO JAPAN"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "close_call",
+  "hook": "DON'T LET THE GAS CAR CATCH YOU"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "jet_mode",
+  "hook": "SKIP TRAFFIC LIKE THIS"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "world_tour",
+  "hook": "WHICH COUNTRY IS YOUR FAVE?"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "close_call",
+  "hook": "ONE MISTAKE..."
+ },
+ {
+  "date": "2026-12-06",
+  "format": "the_jump",
+  "hook": "POV: YOU HIT THE LOOP RAMP"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "world_tour",
+  "hook": "ONE FLYING CAR. SIX COUNTRIES."
+ },
+ {
+  "date": "2026-12-06",
+  "format": "close_call",
+  "hook": "DON'T LET THE GAS CAR CATCH YOU"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "the_jump",
+  "hook": "POV: YOU HIT THE VIRAL JUMP"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "jet_mode",
+  "hook": "SKIP TRAFFIC LIKE THIS"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "garage",
+  "hook": "16 ELECTRIC CARS PICK ONE"
  }
 ]
