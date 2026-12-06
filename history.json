@@ -615,5 +615,23 @@
   "levels": [
    15
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "format": "death_montage",
+  "levels": [
+   11,
+   12,
+   18,
+   26,
+   28
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "format": "challenge",
+  "levels": [
+   26
+  ]
  }
 ]
