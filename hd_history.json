@@ -1768,5 +1768,55 @@
   "date": "2026-12-06",
   "format": "garage",
   "hook": "16 ELECTRIC CARS PICK ONE"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "the_jump",
+  "hook": "POV: FULL SEND OFF THE RAMP"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "close_call",
+  "hook": "ONE MISTAKE..."
+ },
+ {
+  "date": "2026-12-07",
+  "format": "world_tour",
+  "hook": "DRIVE FROM THE USA TO JAPAN"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "the_jump",
+  "hook": "WAIT FOR THE LANDING..."
+ },
+ {
+  "date": "2026-12-07",
+  "format": "jet_mode",
+  "hook": "JET MODE: ACTIVATED"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "close_call",
+  "hook": "ONE MISTAKE..."
+ },
+ {
+  "date": "2026-12-07",
+  "format": "the_jump",
+  "hook": "WAIT FOR THE LANDING..."
+ },
+ {
+  "date": "2026-12-07",
+  "format": "garage",
+  "hook": "16 ELECTRIC CARS PICK ONE"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "gas_chase",
+  "hook": "RUN FROM THE GAS CAR"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "jet_mode",
+  "hook": "JET MODE: ACTIVATED"
  }
 ]
