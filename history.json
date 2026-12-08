@@ -647,5 +647,21 @@
   "levels": [
    13
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "format": "triple_fail",
+  "levels": [
+   1,
+   21,
+   23
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "format": "fail_then_clear",
+  "levels": [
+   3
+  ]
  }
 ]
