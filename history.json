@@ -681,5 +681,19 @@
   "levels": [
    22
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "format": "single_fail",
+  "levels": [
+   24
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "format": "challenge",
+  "levels": [
+   28
+  ]
  }
 ]
