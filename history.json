@@ -729,5 +729,19 @@
    19,
    30
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "format": "freeze_guess",
+  "levels": [
+   23
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "format": "he_said",
+  "levels": [
+   1
+  ]
  }
 ]
