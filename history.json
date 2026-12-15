@@ -757,5 +757,21 @@
   "levels": [
    16
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "format": "freeze_guess",
+  "levels": [
+   2
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "format": "triple_fail",
+  "levels": [
+   13,
+   26,
+   27
+  ]
  }
 ]
