@@ -773,5 +773,19 @@
    26,
    27
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "format": "single_fail",
+  "levels": [
+   19
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "format": "freeze_guess",
+  "levels": [
+   21
+  ]
  }
 ]
