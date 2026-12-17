@@ -787,5 +787,23 @@
   "levels": [
    21
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "format": "fail_then_clear",
+  "levels": [
+   5
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "format": "death_montage",
+  "levels": [
+   12,
+   28,
+   23,
+   17,
+   9
+  ]
  }
 ]
