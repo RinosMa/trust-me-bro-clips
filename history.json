@@ -865,5 +865,19 @@
   "levels": [
    10
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "format": "he_said",
+  "levels": [
+   23
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "format": "freeze_guess",
+  "levels": [
+   13
+  ]
  }
 ]
