@@ -913,5 +913,19 @@
    16,
    19
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "format": "freeze_guess",
+  "levels": [
+   24
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "format": "challenge",
+  "levels": [
+   29
+  ]
  }
 ]
