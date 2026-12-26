@@ -927,5 +927,23 @@
   "levels": [
    29
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "format": "death_montage",
+  "levels": [
+   18,
+   20,
+   10,
+   8,
+   1
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "format": "he_said",
+  "levels": [
+   9
+  ]
  }
 ]
