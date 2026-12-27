@@ -945,5 +945,19 @@
   "levels": [
    9
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "format": "fail_then_clear",
+  "levels": [
+   13
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "format": "single_fail",
+  "levels": [
+   17
+  ]
  }
 ]
