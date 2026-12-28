@@ -959,5 +959,19 @@
   "levels": [
    17
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "format": "freeze_guess",
+  "levels": [
+   11
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "format": "challenge",
+  "levels": [
+   3
+  ]
  }
 ]
