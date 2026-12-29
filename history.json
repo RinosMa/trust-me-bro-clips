@@ -973,5 +973,25 @@
   "levels": [
    3
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "format": "death_montage",
+  "levels": [
+   19,
+   7,
+   23,
+   2,
+   27
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "format": "triple_fail",
+  "levels": [
+   15,
+   26,
+   30
+  ]
  }
 ]
