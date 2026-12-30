@@ -993,5 +993,19 @@
    26,
    30
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "format": "he_said",
+  "levels": [
+   5
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "format": "single_fail",
+  "levels": [
+   29
+  ]
  }
 ]
