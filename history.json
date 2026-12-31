@@ -1007,5 +1007,23 @@
   "levels": [
    29
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "format": "death_montage",
+  "levels": [
+   16,
+   22,
+   12,
+   1,
+   21
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "format": "freeze_guess",
+  "levels": [
+   8
+  ]
  }
 ]
