@@ -1025,5 +1025,21 @@
   "levels": [
    8
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "format": "he_said",
+  "levels": [
+   24
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "format": "triple_fail",
+  "levels": [
+   20,
+   24,
+   28
+  ]
  }
 ]
