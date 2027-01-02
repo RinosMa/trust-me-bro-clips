@@ -1041,5 +1041,23 @@
    24,
    28
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "format": "freeze_guess",
+  "levels": [
+   27
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "format": "death_montage",
+  "levels": [
+   17,
+   2,
+   7,
+   9,
+   27
+  ]
  }
 ]
